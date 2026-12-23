@@ -8,15 +8,15 @@ Software Developer at **dti digital** and Software Engineering student at **PUC 
 ### Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nodejs,nestjs,jest,git&theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,nestjs,jest,git&theme=light" height="44" alt="TypeScript, JavaScript, React and React Native, Node.js, NestJS, Jest, Git">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnodejs%2Cnestjs%2Cjest%2Cgit&theme=dark">
+  <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnodejs%2Cnestjs%2Cjest%2Cgit&theme=light" height="44" alt="TypeScript, JavaScript, React and React Native, Node.js, NestJS, Jest, Git">
 </picture>
 
 Also worked with
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rails,postgres,cs,firebase&theme=dark">
-  <img src="https://skillicons.dev/icons?i=rails,postgres,cs,firebase&theme=light" height="32" alt="Ruby on Rails, PostgreSQL, C#, Firebase">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rails%2Cpostgres%2Ccs%2Cfirebase&theme=dark">
+  <img src="https://skillicons.dev/icons?i=rails%2Cpostgres%2Ccs%2Cfirebase&theme=light" height="32" alt="Ruby on Rails, PostgreSQL, C#, Firebase">
 </picture>
 
 ### Recent work
